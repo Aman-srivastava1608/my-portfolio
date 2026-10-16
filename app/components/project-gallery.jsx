@@ -1,8 +1,9 @@
-﻿"use client";
+"use client";
 
 import { useEffect, useRef, useState } from "react";
 import { useReducedMotion } from "framer-motion";
-import { FiArrowLeft, FiArrowRight, FiGrid, FiPause, FiPlay } from "react-icons/fi";
+import { personalData } from "@/utils/data/personal-data";
+import { FiArrowLeft, FiArrowRight, FiArrowUpRight, FiGrid, FiPause, FiPlay } from "react-icons/fi";
 
 export default function ProjectGallery({ children, resetKey, onViewAll }) {
   const [expanded, setExpanded] = useState(false);
@@ -57,6 +58,6 @@ export default function ProjectGallery({ children, resetKey, onViewAll }) {
       onBlurCapture={event => { if (!event.currentTarget.contains(event.relatedTarget)) interaction.current.focus = false; }}>
       {children}
     </div>
-    <div className="gallery-bottom"><span>{expanded ? "All projects, in one place." : "Scroll to explore · Hover to pause"}</span><button type="button" className="button secondary view-all-projects" aria-expanded={expanded} aria-controls="project-collection" onClick={toggle}><FiGrid /> {expanded ? "Back to carousel" : "View all projects"} <FiArrowRight /></button></div>
+    <div className="gallery-bottom"><span>{expanded ? "All projects, in one place." : "Scroll to explore · Hover to pause"}</span><div className="gallery-footer-actions"><a className="gallery-github" href={personalData.github} target="_blank" rel="noreferrer">More on GitHub <FiArrowUpRight /></a><button type="button" className="button secondary view-all-projects" aria-expanded={expanded} aria-controls="project-collection" onClick={toggle}><FiGrid /> {expanded ? "Back to carousel" : "View all projects"} <FiArrowRight /></button></div></div>
   </div>;
 }
