@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { motion, useMotionValue, useSpring, useTransform, useReducedMotion } from "framer-motion";
-import { FiArrowUpRight, FiArrowDown, FiGithub, FiLinkedin, FiDownload, FiCode } from "react-icons/fi";
+import { FiArrowUpRight, FiArrowDown, FiGithub, FiLinkedin, FiDownload } from "react-icons/fi";
 import { personalData as person } from "@/utils/data/personal-data";
 
 const ease = [0.22, 1, 0.36, 1];
@@ -59,8 +59,6 @@ export default function CinematicHero() {
         <div className="portrait-card-top"><span>THE DEVELOPER</span><FiArrowUpRight /></div>
         <div className="portrait-card-bottom"><small>CURIOUS MIND. BUILDER’S SPIRIT.</small><strong>Aman Kumar<span>.</span></strong><div><span>React</span><span>Next.js</span><span>Node.js</span></div></div>
       </motion.div>
-      <motion.div className="floating-code" aria-hidden="true" animate={reduce ? {} : {y:[0,-10,0]}} transition={{duration:5,repeat:Infinity,ease:"easeInOut"}}><div><i /><i /><i /><span>build-something.tsx</span></div><code><span className="code-purple">const</span> developer = {'{'}<br /><span className="code-indent">name: <span className="code-green">"Aman"</span>,</span><br /><span className="code-indent">mindset: <span className="code-green">"keep building"</span></span><br />{'}'};</code><p><span /> Ready to create.</p></motion.div>
-      <motion.div className="floating-label" aria-hidden="true" animate={reduce ? {} : {y:[0,8,0]}} transition={{duration:4,repeat:Infinity,ease:"easeInOut"}}><span><FiCode /></span><div>From idea to interface<small>Every detail considered.</small></div></motion.div>
       <motion.svg className="hero-spark" aria-hidden="true" viewBox="0 0 100 100" animate={reduce ? {} : {rotate:360}} transition={{duration:30,repeat:Infinity,ease:"linear"}}><path d="M50 0L58 34L85 15L66 42L100 50L66 58L85 85L58 66L50 100L42 66L15 85L34 58L0 50L34 42L15 15L42 34Z" fill="currentColor" /></motion.svg>
     </motion.div>
     <div className="cinematic-bottom"><a href="#projects"><span className="scroll-cue"><motion.i animate={reduce ? {} : {y:[0,9,0],opacity:[1,0.4,1]}} transition={{duration:1.8,repeat:Infinity}} /></span>SCROLL TO DISCOVER <FiArrowDown /></a><span>DESIGN MINDED. ENGINEERING DRIVEN.</span></div>

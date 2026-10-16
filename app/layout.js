@@ -11,6 +11,11 @@ export const metadata = {
   description:
     "Explore Aman Kumar's full stack development portfolio: responsive interfaces, research tools, and practical web applications built with React, Next.js, Node.js, and SQL.",
   applicationName: "Aman Kumar Portfolio",
+  icons: {
+    icon: [{ url: "/favicon-aman-v2.png", type: "image/png", sizes: "512x512" }],
+    shortcut: "/favicon-aman-v2.png",
+    apple: [{ url: "/apple-touch-icon-aman-v2.png", sizes: "180x180" }],
+  },
   authors: [{ name: "Aman Kumar" }],
   openGraph: {
     title: "Aman Kumar | Full Stack Developer",

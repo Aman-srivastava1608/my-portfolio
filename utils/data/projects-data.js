@@ -1,5 +1,22 @@
 export const projectsData = [
     {
+        id: 7,
+        name: 'Wedding Point',
+        description: 'A dynamic wedding-services platform bringing partner listings, bookings across six service categories, and operational controls into one connected experience.',
+        tools: ['React', 'Next.js', 'Node.js', 'Express', 'PostgreSQL'],
+        role: 'Full Stack Developer',
+        duration: 'Jun 2026 - Present',
+        featured: true,
+        image: '/projects/wedding-point.png',
+        code: '',
+        demo: 'https://weddingpoint.in/',
+        details: {
+            challenge: 'Connect wedding-service bookings with partner onboarding and the operational controls needed to manage a multi-category platform.',
+            approach: 'Built a dynamic platform using React, Next.js, Node.js/Express.js, and PostgreSQL, with distinct Super Admin, Employee, and Partner roles.',
+            features: ['Bookings across venues, photography and videography, food and catering, entertainment, decoration, and beauty services', 'Super Admin, Employee, and Partner access roles', 'Four-step partner KYC for service listings', 'Dashboard visibility into payment-release status and details'],
+        },
+    },
+    {
         id: 1,
         name: 'Shrusti Clothing Management System',
         description: 'Built a production-level full-stack web application to manage clothing manufacturing workflow, including staff management, wages, advance payments, production tracking, dashboards, and reporting.',
