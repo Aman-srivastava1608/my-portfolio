@@ -5,6 +5,7 @@ import "react-toastify/dist/ReactToastify.css";
 import "./css/globals.scss";
 import "./css/premium.scss";
 import "./css/elevated.scss";
+import "./css/studio.scss";
 
 export const metadata = {
   title: "Aman Kumar — Full Stack Developer",

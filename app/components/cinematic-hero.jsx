@@ -42,11 +42,12 @@ export default function CinematicHero() {
     <motion.div className="cinematic-copy" variants={container} initial={reduce ? false : "hidden"} animate="show">
       <motion.div variants={item} className="availability"><span /> Available for website & app projects</motion.div>
       <motion.p variants={item} className="hero-intro">AMAN KUMAR / FULL STACK DEVELOPER</motion.p>
-      <h1 aria-label="I turn ideas into things people love to use.">
-        <span className="headline-line"><motion.span variants={item}>I turn ideas</motion.span></span>
-        <span className="headline-line"><motion.span variants={item}>into <em>experiences.</em></motion.span></span>
+      <h1 aria-label="Thoughtful code. Remarkable experiences.">
+        <span className="headline-line"><motion.span variants={item}>Thoughtful code.</motion.span></span>
+        <span className="headline-line"><motion.span variants={item}>Remarkable</motion.span></span>
+        <span className="headline-line"><motion.span variants={item}><em>experiences.</em></motion.span></span>
       </h1>
-      <motion.p variants={item} className="cinematic-description">Thoughtful interfaces. Solid engineering.<br />Available to build websites and apps that feel as good as they work.</motion.p>
+      <motion.p variants={item} className="cinematic-description">I’m Aman, a full stack developer turning ambitious ideas into considered digital experiences. Built with purpose. Finished with care.</motion.p>
       <motion.div variants={item} className="hero-actions"><MagneticLink className="button primary" href="#projects">Discover my work <FiArrowUpRight /></MagneticLink><MagneticLink className="button secondary" href={person.resume} target="_blank" rel="noreferrer">My resume <FiDownload /></MagneticLink></motion.div>
       <motion.a variants={item} className="hero-project-link" href="#hire">Need a website, app, or project update? Let’s connect <FiArrowUpRight /></motion.a>
       <motion.div variants={item} className="cinematic-social"><a href={person.github} target="_blank" rel="noreferrer" aria-label="GitHub"><FiGithub /></a><a href={person.linkedIn} target="_blank" rel="noreferrer" aria-label="LinkedIn"><FiLinkedin /></a><span /><p>Based in {person.address}<br /><small>Open to remote collaboration</small></p></motion.div>
@@ -59,7 +60,6 @@ export default function CinematicHero() {
         <div className="portrait-card-top"><span>THE DEVELOPER</span><FiArrowUpRight /></div>
         <div className="portrait-card-bottom"><small>CURIOUS MIND. BUILDER’S SPIRIT.</small><strong>Aman Kumar<span>.</span></strong><div><span>React</span><span>Next.js</span><span>Node.js</span></div></div>
       </motion.div>
-      <motion.svg className="hero-spark" aria-hidden="true" viewBox="0 0 100 100" animate={reduce ? {} : {rotate:360}} transition={{duration:30,repeat:Infinity,ease:"linear"}}><path d="M50 0L58 34L85 15L66 42L100 50L66 58L85 85L58 66L50 100L42 66L15 85L34 58L0 50L34 42L15 15L42 34Z" fill="currentColor" /></motion.svg>
     </motion.div>
     <div className="cinematic-bottom"><a href="#projects"><span className="scroll-cue"><motion.i animate={reduce ? {} : {y:[0,9,0],opacity:[1,0.4,1]}} transition={{duration:1.8,repeat:Infinity}} /></span>SCROLL TO DISCOVER <FiArrowDown /></a><span>DESIGN MINDED. ENGINEERING DRIVEN.</span></div>
   </section>;
