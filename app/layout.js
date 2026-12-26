@@ -1,4 +1,5 @@
 import Script from "next/script";
+import { siteUrl, siteTitle, siteDescription, isDeployPreview } from "@/utils/seo";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
@@ -8,10 +9,13 @@ import "./css/elevated.scss";
 import "./css/studio.scss";
 
 export const metadata = {
-  title: "Aman Kumar — Full Stack Developer",
-  description:
-    "Explore Aman Kumar's full stack development portfolio: responsive interfaces, research tools, and practical web applications built with React, Next.js, Node.js, and SQL.",
+  metadataBase: new URL(siteUrl),
+  title: { default: siteTitle, template: "%s | Aman Kumar" },
+  description: siteDescription,
   applicationName: "Aman Kumar Portfolio",
+  keywords: ["Aman Kumar", "hire a web developer", "hire a developer India", "build a website", "website development services", "business website development", "custom web application development", "website redesign", "web developer Bihar"],
+  robots: { index: !isDeployPreview, follow: !isDeployPreview },
+  verification: { google: process.env.GOOGLE_SITE_VERIFICATION || undefined },
   icons: {
     icon: [{ url: "/favicon-aman-v2.png", type: "image/png", sizes: "512x512" }],
     shortcut: "/favicon-aman-v2.png",
@@ -19,15 +23,19 @@ export const metadata = {
   },
   authors: [{ name: "Aman Kumar" }],
   openGraph: {
-    title: "Aman Kumar | Full Stack Developer",
-    description: "Thoughtful code. Meaningful digital experiences. Explore my work and let's build something together.",
+    title: siteTitle,
+    description: siteDescription,
+    url: siteUrl,
+    siteName: "Aman Kumar Portfolio",
+    images: [{ url: "/profile-professional-v2.png", alt: "Aman Kumar, full stack developer in Bihar, India" }],
     type: "website",
     locale: "en_IN",
   },
   twitter: {
-    card: "summary",
-    title: "Aman Kumar | Full Stack Developer",
-    description: "Web applications built with purpose and crafted with care.",
+    card: "summary_large_image",
+    title: siteTitle,
+    description: siteDescription,
+    images: ["/profile-professional-v2.png"],
   },
 };
 

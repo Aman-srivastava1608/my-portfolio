@@ -42,12 +42,12 @@ export default function CinematicHero() {
     <motion.div className="cinematic-copy" variants={container} initial={reduce ? false : "hidden"} animate="show">
       <motion.div variants={item} className="availability"><span /> Available for website & app projects</motion.div>
       <motion.p variants={item} className="hero-intro">AMAN KUMAR / FULL STACK DEVELOPER</motion.p>
-      <h1 aria-label="Thoughtful code. Remarkable experiences.">
+      <h1>
         <span className="headline-line"><motion.span variants={item}>Thoughtful code.</motion.span></span>
         <span className="headline-line"><motion.span variants={item}>Remarkable</motion.span></span>
         <span className="headline-line"><motion.span variants={item}><em>experiences.</em></motion.span></span>
       </h1>
-      <motion.p variants={item} className="cinematic-description">I’m Aman, a full stack developer turning ambitious ideas into considered digital experiences. Built with purpose. Finished with care.</motion.p>
+      <motion.p variants={item} className="cinematic-description">Need a website for your business? I'm Aman Kumar, a web developer based in Bihar, India. I create professional websites and custom web applications, with care in every detail.</motion.p>
       <motion.div variants={item} className="hero-actions"><MagneticLink className="button primary" href="#projects">Discover my work <FiArrowUpRight /></MagneticLink><MagneticLink className="button secondary" href={person.resume} target="_blank" rel="noreferrer">My resume <FiDownload /></MagneticLink></motion.div>
       <motion.a variants={item} className="hero-project-link" href="#hire">Need a website, app, or project update? Let’s connect <FiArrowUpRight /></motion.a>
       <motion.div variants={item} className="cinematic-social"><a href={person.github} target="_blank" rel="noreferrer" aria-label="GitHub"><FiGithub /></a><a href={person.linkedIn} target="_blank" rel="noreferrer" aria-label="LinkedIn"><FiLinkedin /></a><span /><p>Based in {person.address}<br /><small>Open to remote collaboration</small></p></motion.div>
@@ -58,7 +58,7 @@ export default function CinematicHero() {
         <Image src={person.profile} alt="Aman Kumar, full stack developer" width={560} height={690} priority sizes="(max-width: 800px) 85vw, 38vw" className="hero-portrait-image" />
         <div className="portrait-gradient" />
         <div className="portrait-card-top"><span>THE DEVELOPER</span><FiArrowUpRight /></div>
-        <div className="portrait-card-bottom"><small>CURIOUS MIND. BUILDER’S SPIRIT.</small><strong>Aman Kumar<span>.</span></strong><div><span>React</span><span>Next.js</span><span>Node.js</span></div></div>
+        <div className="portrait-card-bottom"><small>CURIOUS MIND. BUILDER’S SPIRIT.</small><strong>Aman Kumar<span>.</span></strong></div>
       </motion.div>
     </motion.div>
     <div className="cinematic-bottom"><a href="#projects"><span className="scroll-cue"><motion.i animate={reduce ? {} : {y:[0,9,0],opacity:[1,0.4,1]}} transition={{duration:1.8,repeat:Infinity}} /></span>SCROLL TO DISCOVER <FiArrowDown /></a><span>DESIGN MINDED. ENGINEERING DRIVEN.</span></div>

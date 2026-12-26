@@ -23,13 +23,13 @@ export default function ProjectInquiry({ onSelect, reduceMotion }) {
       <motion.div className="inquiry-shell motion-reveal" initial={reduceMotion ? false : {opacity:0,y:24}} whileInView={{opacity:1,y:0}} viewport={{once:true,amount:0.1}}>
         <div className="inquiry-heading">
           <div className="eyebrow">LET’S WORK TOGETHER</div>
-          <h2>Your next project.<br /><span>Let’s make it happen.</span></h2>
-          <p>Available for website and app projects. Starting from scratch or improving something you already have? Tell me what you need, and we can discuss the next step.</p>
+          <h2>Hire a web developer.<br /><span>Build something that matters.</span></h2>
+          <p>Looking to build a website for your business? I offer website development, custom web applications, and website redesigns. Share your idea, or tell me what needs improving, and we can plan the next step.</p>
         </div>
         <div className="inquiry-options">
           {[
-            { type: inquiryTypes[0], icon: <FiPlus />, title: "Build something new", description: "A website, mobile app, or custom web application. Let’s talk about your idea." },
-            { type: inquiryTypes[1], icon: <FiRefreshCw />, title: "Improve an existing project", description: "A redesign, new features, or fixes. Let’s discuss what needs to change." },
+            { type: inquiryTypes[0], icon: <FiPlus />, title: "Build your business website", description: "A professional, responsive website or custom web application designed around your business and the people who use it." },
+            { type: inquiryTypes[1], icon: <FiRefreshCw />, title: "Redesign your website", description: "Refresh your website design, add useful features, or fix the issues holding it back. Tell me what needs to change." },
           ].map(option => (
             <article key={option.type} className="inquiry-option">
               <span className="inquiry-icon">{option.icon}</span>
