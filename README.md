@@ -1,6 +1,6 @@
 # Aman Kumar Portfolio
 
-A custom Next.js portfolio with a portrait-led midnight and violet visual system, self-hosted Manrope typography, responsive layouts, Framer Motion animations, project filtering, project detail dialogs, and a floating portfolio assistant.
+A custom Next.js portfolio with a portrait-led light visual system with pearl white surfaces and navy blue accents, self-hosted Manrope typography, responsive layouts, Framer Motion animations, project filtering, project detail dialogs, and a floating portfolio assistant.
 
 ## Run locally
 
@@ -17,7 +17,9 @@ For production, run `npm run build` followed by `npm run start`.
 
 - `app/components/premium-portfolio.jsx`: page sections, interactions, and project details.
 - `app/components/cinematic-hero.jsx`: staggered heading entrance, spring portrait tilt, magnetic links, and floating accents.
-- `app/css/elevated.scss`: the current visual direction and self-hosted typography.
+- `app/css/light.scss`: the active light palette, including forms, dialogs, navigation and chat.
+- `app/css/studio.scss`: studio layouts, typography and responsive behavior.
+- `app/css/elevated.scss`: shared portrait and motion foundations.
 - `app/css/premium.scss`: shared responsive layout and component foundations.
 - `utils/data/personal-data.js`: profile, social links, contact details, and resume.
 - `utils/data/projects-data.js`: project summaries, tools, and live/source links.
