@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { FiArrowUpRight, FiPlus, FiRefreshCw } from "react-icons/fi";
+import { FiArrowUpRight, FiPlus, FiRefreshCw, FiCheck } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { personalData } from "@/utils/data/personal-data";
 
@@ -26,20 +26,7 @@ export default function ProjectInquiry({ onSelect, reduceMotion }) {
           <h2>Hire a web developer.<br /><span>Build something that matters.</span></h2>
           <p>Looking to build a website for your business? I offer website development, custom web applications, and website redesigns. Share your idea, or tell me what needs improving, and we can plan the next step.</p>
         </div>
-        <div className="inquiry-options">
-          {[
-            { type: inquiryTypes[0], icon: <FiPlus />, title: "Build your business website", description: "A professional, responsive website or custom web application designed around your business and the people who use it." },
-            { type: inquiryTypes[1], icon: <FiRefreshCw />, title: "Redesign your website", description: "Refresh your website design, add useful features, or fix the issues holding it back. Tell me what needs to change." },
-          ].map(option => (
-            <article key={option.type} className="inquiry-option">
-              <span className="inquiry-icon">{option.icon}</span>
-              <h3>{option.title}</h3>
-              <p>{option.description}</p>
-              <a className="inquiry-whatsapp" href={whatsappInquiryUrl(option.type)} target="_blank" rel="noreferrer"><FaWhatsapp /> Discuss on WhatsApp <FiArrowUpRight /></a>
-              <a className="inquiry-form-link" href="#contact" onClick={() => onSelect(option.type)}>Prefer a form? Send your brief <FiArrowUpRight /></a>
-            </article>
-          ))}
-        </div>
+        <div className="inquiry-services"><ul>{["Business website development", "Frontend and backend development", "Interface redesign and optimization", "Maintenance and feature updates"].map(service => <li key={service}><FiCheck />{service}</li>)}</ul><a className="button primary" href="#contact" onClick={() => onSelect(inquiryTypes[0])}>Let's discuss your project</a></div>
       </motion.div>
     </section>
   );

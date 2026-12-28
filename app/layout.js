@@ -8,6 +8,9 @@ import "./css/premium.scss";
 import "./css/elevated.scss";
 import "./css/studio.scss";
 import "./css/light.scss";
+import "./css/reference.scss";
+import "./css/project-showcase.scss";
+import "./css/capabilities-showcase.scss";
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
